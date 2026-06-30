@@ -1,0 +1,2 @@
+class PetAgeNotValid(Exception):
+    pass
