@@ -57,10 +57,10 @@ Inicia el servidor local de desarrollo de Uvicorn con recarga automática:
 ```bash
 python -m uvicorn main:app --reload
 ```
-*El backend quedará escuchando en la dirección: `http://localhost:8000`*
+*El backend quedará escuchando en la dirección: ["http://127.0.0.1:8000/docs"]
 
 ### 5. Despliegue del Frontend
-Abre el archivo `frontend/index.html` mediante un servidor local como la extensión **Live Server** de Visual Studio Code (`http://localhost:5500`) o abriendo el fichero directamente en cualquier navegador web moderno de escritorio.
+Abre el archivo `frontend/index.html` mediante un servidor local como la extensión **Live Server** de Visual Studio
 
 ---
 
