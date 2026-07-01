@@ -71,21 +71,34 @@ Abre el archivo `frontend/index.html` mediante un servidor local como la extensi
 * **`PUT /pets/{id}`**: Modifica los atributos de un registro existente.
 * **`DELETE /pets/{id}`**: Elimina de manera permanente un registro por su ID. 
 
-📅 Planificación del Proyecto
-Historias de Usuario (User Stories)
-🐾 HU1: Registrar una mascota
-Como cuidador o dueño de mascotas,
-quiero poder registrar una nueva mascota introduciendo su nombre, especie y edad,
-para tenerla clasificada correctamente en el sistema.
-Criterio de aceptación: El sistema debe validar que la edad sea un dato válido y guardar la especie (ej. Perro, Gato) en la base de datos.
-📋 HU2: Listar todas las mascotas
-Como administrador de la aplicación,
-quiero ver una lista con todas las mascotas registradas reflejando su nombre, especie y edad,
-para tener un control visual de todos los animales guardados.
-Criterio de aceptación: Si el servidor backend está caído o apagado, la interfaz debe mostrar un mensaje en rojo indicando "No se pudo conectar con el servidor backend".
-🗑️ HU3: Eliminar una mascota
-Como usuario,
-quiero poder borrar una mascota del sistema mediante su ID,
-para quitarla del panel cuando ya no requiera seguimiento.
-🗂️ Gestión del Backlog (Kanban)
-El ciclo de vida de estas historias de usuario (Product Backlog y Sprint Backlog) se gestiona de forma interactiva y visual a través de GitHub Projects en nuestro repositorio principal.
+# 📅 Planificación del Proyecto
+
+## Historias de Usuario (User Stories) 🐾
+
+### HU1: Registrar una mascota
+* **Como:** Cuidador o dueño de mascotas.
+* **Quiero:** Poder registrar una nueva mascota introduciendo su nombre, especie y edad.
+* **Para:** Tenerla clasificada correctamente en el sistema.
+* **Criterio de aceptación:** El sistema debe validar que la edad sea un dato válido y guardar la especie (ej. Perro, Gato) en la base de datos.
+
+---
+
+### HU2: Listar todas las mascotas
+* **Como:** Administrador de la aplicación.
+* **Quiero:** Ver una lista con todas las mascotas registradas reflejando su nombre, especie y edad.
+* **Para:** Tener un control visual de todos los animales guardados.
+* **Criterio de aceptación:** Si el servidor backend está caído o apagado, la interfaz debe mostrar un mensaje en rojo indicando: *"No se pudo conectar con el servidor backend"*.
+
+---
+
+### HU3: Eliminar una mascota
+* **Como:** Usuario.
+* **Quiero:** Poder borrar una mascota del sistema mediante su ID.
+* **Para:** Quitarla del panel cuando ya no requiera seguimiento.
+
+---
+
+## 🗂️ Gestión del Backlog (Kanban)
+
+El ciclo de vida de estas historias de usuario (Product Backlog y Sprint Backlog) se gestiona de forma interactiva y visual a través de **GitHub Projects** en nuestro repositorio principal.
+
